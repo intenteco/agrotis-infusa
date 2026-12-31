@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 111616,
-    "path": "\\\\?\\C:\\github\\eco-intent\\agrotis-infusa\\dist\\agrotis-infusa.10d",
+    "path": "\\/?/<workspace>/eco-intent/agrotis-infusa/dist/agrotis-infusa.10d",
     "sha256": "655f135d031ec67cc15c5c52ec50dd2426d3631ee35c6bcb8f6d116b8d030565"
   },
   "textures": {

@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 111616,
-    "path": "\\/?/<workspace>/eco-intent/agrotis-infusa/dist/agrotis-infusa.10d",
-    "sha256": "655f135d031ec67cc15c5c52ec50dd2426d3631ee35c6bcb8f6d116b8d030565"
+    "bytes": 125760,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\agrotis-infusa\\subd\\export\\agrotis-infusa-pbr.10d",
+    "sha256": "ce3c79e2eabbd9c73884952abb8995e9ce1127aa3fa0125f4664d0da0abafd60"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 195348,
+      "bytes": 4846281,
       "camera_distance_applied": 0.07224533706903458,
       "camera_distance_requested": 0.07224533706903458,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "861a61dd234b09bce1cf68449af7ff2e83cf9f9c95244506330750071c3b1d93",
+      "sha256": "4ee7a03c592c381ac34052135c4ddbcc6cb624d74474ef663f14091451e6a0ac",
       "width": 2048
     },
     {
-      "bytes": 159899,
+      "bytes": 4781502,
       "camera_distance_applied": 0.07224533706903458,
       "camera_distance_requested": 0.07224533706903458,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "fd28f313e2060c937875dfe1b185efc8e113f90ccd7e42018033a6518f426eeb",
+      "sha256": "be82d7475be61f39c7f7fe50603d33554ea9f761354f1f81f62a6fcb0ad651e0",
       "width": 2048
     },
     {
-      "bytes": 198830,
+      "bytes": 4812133,
       "camera_distance_applied": 0.07224533706903458,
       "camera_distance_requested": 0.07224533706903458,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "d02116dac3793431fbce208ff145d9aff41b866001cb0a767721998fc365696f",
+      "sha256": "10d6eb8108084051276742548ab5314c57fcf3a6c80317336187884654485dc2",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "agrotis-infusa",
-  "inspected_by_generator": false
+  ]
 }

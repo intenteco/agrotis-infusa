@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1420544,
-    "path": "\\\\?\\C:\\github\\eco-intent\\agrotis-infusa\\dist\\agrotis-infusa-pbr.10d",
+    "path": "agrotis-infusa/dist/agrotis-infusa-pbr.10d",
     "sha256": "df706916645663c6ebca6221b9532e9e43c14699f82cdc86857731cce8918a42"
   },
   "textures": {
     "asset_key": "outputs/agrotis-infusa-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\agrotis-infusa\\dist\\agrotis-infusa.hmc",
+    "hmc_path": "agrotis-infusa/dist/agrotis-infusa.hmc",
     "hmc_sha256": "9eb97fb73e6b399ebe42aee6c12e118fcdad3a1a9beee0c0b4508711ccd6d144",
     "requested": 2,
     "resident": 2
